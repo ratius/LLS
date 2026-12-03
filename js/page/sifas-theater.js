@@ -187,7 +187,7 @@ function MakeModal(story_id){
 		});
 		const characterId = result.tags[parseInt(text[0],10)];
 		const characterData = LLSIdol.findCharacterData(characterId);
-		const characterName = characterData.firstName === '嵐珠' ? 'ランジュ' : characterData.firstName; 
+		const characterName = characterData?.firstName === '嵐珠' ? 'ランジュ' : characterData?.firstName; 
 		const characterNameElement = characterData
 			? `<span class="modal-character-face">${LLSIdol.drawFaceFromObject(characterData, 32)}</span><span class="modal-character-name">${characterName}</span>`
 			: text[0];
