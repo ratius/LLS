@@ -24,6 +24,9 @@ const tagData = {
 	"Yumi"     : {"name": "ゆみ先生"   , "r":112, "g":112, "b":112, "style": "button-hexa"},
 	"SukiSukiClub" : {"name": "好き好きクラブの皆さん", "r":112, "g":112, "b":112, "style": "button-hexa"},
 	"Kohara"   : {"name": "小原好美"   , "r":  0, "g":168, "b":107, "style": "button-hexa"},
+	"Hoshimiya": {"name": "星宮じゅりあ","r":255, "g":153, "b":  0, "style": "button-hexa"},
+	"Asahi"    : {"name": "朝陽花菜",    "r":238, "g":251, "b":195, "style": "button-hexa"},
+	"Yuasa"    : {"name": "湯浅かなえ",  "r":100, "g": 97, "b":191, "style": "button-hexa"},
 
 	"s1" : {"name": "待機室", "r":160, "g":128, "b":128, "style": "button-square"},
 	"s2" : {"name": "補習室", "r":160, "g":128, "b":128, "style": "button-square"},
@@ -37,7 +40,7 @@ const tagData = {
 };
 
 const filterTargets = [
-	{"name": "debug", "condition": "after:2026-07-01 max:10"},
+	{"name": "debug", "condition": "after:2026-10-01 max:10"},
 	{"name": "シーズン1 みらくら待機室ラジオ (全14回)", "condition": "tag:s1"},
 	{"name": "シーズン2 みらくら補習室ラジオ (全31回)", "condition": "tag:s2"},
 	{"name": "シーズン3 みらくら準備室ラジオ (全24回)", "condition": "tag:s3"},

@@ -16,7 +16,7 @@ const tagData = {
 };
 
 const filterTargets = [
-	{"name": "debug", "condition": "after:2026-05-01"},
+	{"name": "debug", "condition": "after:2026-07-01"},
 	{"name": "2025年配信 (全9本)", "condition": "tag:s1 before:2025-12-31"},
 	{"name": "2026年配信 (進行中)", "condition": "tag:s1 after:2026-01-01 before:2026-12-31"},
 	{"name": "----"},
