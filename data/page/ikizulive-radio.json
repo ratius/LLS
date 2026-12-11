@@ -154,7 +154,7 @@
 	"date": "2026-05-20",
 	"title": "いきづらい部！知らんらんらじお！#19",
 	"memo": "前回より始まった、楽曲紹介中にキャストが喋る形式は、リスナーからの提案により「Lコメンタリー」と命名された。",
-	"program": ["オープニング (0:00-)", "おたより紹介 (8:57-)", "楽曲紹介（Daitan Party Time）(19:53-)", "Dou-Da? DO IT! (25:55-)", "楽曲紹介（Silent Stella）(31:14-)"],
+	"program": ["オープニング (0:00-)", "おたより紹介 (8:57-)", "楽曲紹介（Daitan Party Time）(19:53-)", "Dou-Da? DO IT! (25:55-)", "楽曲紹介（Silent Stella） (31:14-)", "お知らせ＆エンディング (35:22-)"],
 	"tags": ["s1", "Ayasaki", "Endo", "Amasawa", "Kotomori"],
 	"tube": "arZT13BBi5s",
 	"length": 2557
@@ -162,9 +162,7 @@
 {
 	"date": "2026-06-03",
 	"title": "いきづらい部！知らんらんらじお！#20",
-	"desc": "",
-	"memo": "",
-	"program": [],
+	"program": ["オープニング (0:00-)", "おたより紹介 (7:38-)", "楽曲紹介（Dou-Da? Doing!）(19:39-)", "Dou-Da? DO IT! (22:17-)", "楽曲紹介（SUPER SUMMER SENSATION!!） (31:27-)", "お知らせ＆エンディング (36:28-)"],
 	"tags": ["s1", "Miyano", "Fujino", "Okumura", "Kotomori"],
 	"tube": "QT28W8FRLok",
 	"length": 2494
@@ -172,9 +170,7 @@
 {
 	"date": "2026-06-17",
 	"title": "いきづらい部！知らんらんらじお！#21",
-	"desc": "",
-	"memo": "",
-	"program": [],
+	"program": ["オープニング (0:00-)", "おたより紹介 (6:57-)", "楽曲紹介（SUPER SUMMER SENSATION!!） (20:16-)", "あなたのヒミツミチ (25:52-)", "楽曲紹介（Silent Stella） (33:08-)", "お知らせ＆エンディング (37:56-)"],
 	"tags": ["s1", "Endo", "Miyano", "Sakano", "Suzunose"],
 	"tube": "9U0wayiAa_Y",
 	"length": 2567
@@ -182,9 +178,7 @@
 {
 	"date": "2026-07-01",
 	"title": "いきづらい部！知らんらんらじお！#22",
-	"desc": "",
-	"memo": "",
-	"program": [],
+	"program": ["オープニング (0:00-)", "おたより紹介 (8:16-)", "楽曲紹介（tap tap tappin'!!）(25:57-)", "寝るときのルーティーン みんなの睡眠事情 (28:46-)", "Dou-Da? DO IT! (31:35-)", "楽曲紹介（未完成なラブレター） (37:47-)", "お知らせ＆エンディング (40:34-)"],
 	"tags": ["s1", "Fujino", "Seko", "Okumura", "Amasawa"],
 	"tube": "1sm-oFPxqbI",
 	"length": 2866
@@ -192,9 +186,7 @@
 {
 	"date": "2026-07-15",
 	"title": "いきづらい部！知らんらんらじお！#23",
-	"desc": "",
-	"memo": "",
-	"program": [],
+	"program": ["オープニング (0:00-)", "おたより紹介 (6:53-)", "2nd Liveのグッズの話 (19:04-)", "楽曲紹介（全力Calling!! I LOVE YOU!!）(31:40-)", "お知らせ＆エンディング (37:34-)"],
 	"tags": ["s1", "Ayasaki", "Miyano", "Fujino", "Sakano"],
 	"tube": "ZQp4o6ufQMY",
 	"length": 2633
@@ -210,9 +202,7 @@
 {
 	"date": "2026-08-12",
 	"title": "いきづらい部！知らんらんらじお！#25",
-	"desc": "",
-	"memo": "",
-	"program": [],
+	"program": ["オープニング (0:00-)", "おたより紹介 (6:35-)", "楽曲紹介（Spinning Parade） (17:41-)", "Dou-Da? DO IT! (22:22-)", "楽曲紹介（チュリ♡CHUちゅきらり♪） (30:33-)", "お知らせ＆エンディング (35:56-)"],
 	"tags": ["s1", "Ayasaki", "Sakano", "Kotomori", "Suzunose"],
 	"tube": "-oainAehSBs",
 	"length": 2579
@@ -222,7 +212,7 @@
 	"title": "いきづらい部！知らんらんらじお！#26",
 	"desc": "",
 	"memo": "アニメ『{{L::前橋ウィッチーズ::https://www.maebashi-witches.com}}』とのコラボ回！",
-	"program": [],
+	"program": ["オープニング (0:00-)", "ゲスト紹介＆おたより紹介 (6:25-)", "楽曲紹介（POP LOVE） (23:09-)", "いきづらい部！からのお知らせ (25:47-)", "あなたのヒミツミチ (27:14-)", "楽曲紹介（スゴすぎ前橋ウィッチーズ！） (35:46-)", "エンディング (40:42-)"],
 	"tags": ["s1", "Sakano", "Amasawa", "Sakikawa", "Momose"],
 	"tube": "bU1uQvGEacI",
 	"length": 2760
@@ -232,7 +222,7 @@
 	"title": "いきづらい部！知らんらんらじお！#27",
 	"desc": "",
 	"memo": "今回は知らんらんらじお放送1周年を記念して、メンバー全員による生配信でのお届け！ ボリュームも大増量！",
-	"program": ["オープニング (9:58-)", "楽曲紹介（Dou-Da? Doing!）(16:42-)", "こーるみー!!!による雑談 (18:37-)", "楽曲紹介（全力Calling!! I LOVE YOU!!）(32:49-)", "既読待ちLOVERSによる雑談 (40:23-)", "楽曲紹介（tap tap tappin'!!）(52:37-)", "恋文乙女純情派による雑談 (58:12-)", "楽曲紹介（未完成なラブレター） (1:15:34)", "みんなで雑談 (1:22:53-)", "楽曲紹介（SUPER SUMMER SENSATION!!） (1:31:15-)", "楽曲紹介（What is my LIFE?） (1:51:00-)", "お知らせ＆エンディング (1:56:46-)"],
+	"program": ["オープニング (9:58-)", "楽曲紹介（Dou-Da? Doing!）(16:42-)", "こーるみー!!!による雑談 (18:37-)", "楽曲紹介（全力Calling!! I LOVE YOU!!）(32:49-)", "既読待ちLOVERSによる雑談 (40:23-)", "楽曲紹介（tap tap tappin'!!）(52:37-)", "恋文乙女純情派による雑談 (58:12-)", "楽曲紹介（未完成なラブレター） (1:15:34-)", "みんなで雑談 (1:22:53-)", "楽曲紹介（SUPER SUMMER SENSATION!!） (1:31:15-)", "楽曲紹介（What is my LIFE?） (1:51:00-)", "お知らせ＆エンディング (1:56:46-)"],
 	"tags": ["s1", "Ayasaki", "Endo", "Miyano", "Fujino", "Sakano", "Seko", "Okumura", "Amasawa", "Kotomori", "Suzunose"],
 	"tube": "EAufklHL1ZM&t=598s",
 	"length": 7215
@@ -268,14 +258,34 @@
 	"length": 2559
 },
 {
-	"date": "2099-01-01",
-	"title": "いきづらい部！知らんらんらじお！#",
+	"date": "2026-11-04",
+	"title": "いきづらい部！知らんらんらじお！#31",
 	"desc": "",
 	"memo": "",
 	"program": [],
-	"tags": ["s1", "Ayasaki", "Endo", "Miyano", "Fujino", "Sakano", "Seko", "Okumura", "Amasawa", "Kotomori", "Suzunose"],
-	"tube": "",
-	"length": -1
+	"tags": ["s1", "Miyano", "Seko", "Okumura", "Suzunose"],
+	"tube": "PG-zuD6f7k0",
+	"length": 3084
+},
+{
+	"date": "2026-11-20",
+	"title": "いきづらい部！知らんらんらじお！#32",
+	"desc": "",
+	"memo": "",
+	"program": [],
+	"tags": ["s1", "Endo", "Seko", "Amasawa", "Kotomori"],
+	"tube": "0vhtZ0D6K9s",
+	"length": 2588
+},
+{
+	"date": "2026-12-02",
+	"title": "いきづらい部！知らんらんらじお！#33",
+	"desc": "",
+	"memo": "",
+	"program": [],
+	"tags": ["s1", "Ayasaki", "Fujino", "Seko", "Suzunose"],
+	"tube": "L-OraFkGLJQ",
+	"length": 2463
 },
 {
 	"date": "2099-01-01",
